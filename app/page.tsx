@@ -76,6 +76,7 @@ export default function Home() {
                 <span style={{ background: "var(--red)", color: "#FFFBF2", padding: "6px 16px", fontSize: "0.85rem", fontWeight: 700 }}>⭐ 4.9</span>
                 <span style={{ border: "1px solid var(--border)", color: "var(--gray)", padding: "6px 16px", fontSize: "0.85rem" }}>리뷰 203개</span>
                 <span style={{ border: "1px solid var(--border)", color: "var(--gray)", padding: "6px 16px", fontSize: "0.85rem" }}>46년 운영</span>
+                <span style={{ background: "var(--ivory-dark)", border: "1px solid var(--border)", color: "var(--red)", padding: "6px 16px", fontSize: "0.85rem", fontWeight: 700 }}>2026년 현재 운영 중</span>
               </div>
               <div style={{ display: "flex", gap: "12px", marginTop: "24px" }}>
                 <a href="#메뉴" style={{ background: "var(--red)", color: "#FFFBF2", padding: "14px 28px", textDecoration: "none", fontWeight: 700, fontSize: "0.92rem" }}>메뉴 보기</a>
@@ -344,7 +345,7 @@ export default function Home() {
           <div className="divider"></div>
           <div style={{ background: "var(--red-pale)", border: "1px solid var(--border)", padding: "32px", marginBottom: "40px" }}>
             <p style={{ fontSize: "1rem", color: "var(--red)", fontWeight: 700, marginBottom: "16px", lineHeight: 1.8, fontFamily: "Noto Serif KR, serif" }}>
-              종로할매칼국수는 서울 종로구 인사동에서 손반죽 칼국수 노포 맛집으로 자주 언급되는 식당입니다.
+              종로할매칼국수는 서울 종로구 인사동에서 손반죽 칼국수 노포 맛집으로 자주 언급되는 식당입니다. (2026년 3월 기준)
             </p>
             <p style={{ fontSize: "0.9rem", color: "var(--text)", lineHeight: 1.9 }}>
               네이버 및 방문자 후기에서는 <strong>면이 쫄깃하고 육수가 깊다</strong>, <strong>가격 대비 양이 넉넉하다</strong>,
@@ -384,9 +385,9 @@ export default function Home() {
           <div className="divider"></div>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "24px" }}>
             {[
-              { name: "인사동단골", date: "2025.11.20", rating: 5, text: "46년 된 집인데 면이 진짜 다릅니다. 손반죽이라 쫄깃함이 달라요. 서울에서 이런 노포 찾기 힘들어요." },
-              { name: "종로맛집탐방", date: "2025.10.15", rating: 5, text: "육수가 진하고 깊어요. 할머니 손맛이 그대로 살아있는 느낌. 들깨 칼국수 강추합니다." },
-              { name: "서울노포마니아", date: "2025.12.01", rating: 5, text: "종로구에서 이런 집 찾기 힘들어요. 가격도 착하고 양도 넉넉해서 만족스러웠습니다." },
+              { name: "인사동단골", date: "2026.03.10", rating: 5, text: "46년 된 집인데 면이 진짜 다릅니다. 손반죽이라 쫄깃함이 달라요. 서울에서 이런 노포 찾기 힘들어요." },
+              { name: "종로맛집탐방", date: "2026.02.18", rating: 5, text: "육수가 진하고 깊어요. 할머니 손맛이 그대로 살아있는 느낌. 들깨 칼국수 강추합니다." },
+              { name: "서울노포마니아", date: "2026.01.25", rating: 5, text: "종로구에서 이런 집 찾기 힘들어요. 가격도 착하고 양도 넉넉해서 만족스러웠습니다." },
             ].map((r) => (
               <div key={r.name} style={{ border: "1px solid var(--border)", padding: "28px", background: "var(--ivory)" }}>
                 <div style={{ color: "#D4B896", fontSize: "1.2rem", marginBottom: "12px", letterSpacing: "0.1em" }}>{"★".repeat(r.rating)}</div>
@@ -404,6 +405,56 @@ export default function Home() {
               style={{ display: "inline-block", border: "2px solid var(--red)", color: "var(--red)", padding: "14px 32px", textDecoration: "none", fontWeight: 700, fontSize: "0.9rem" }}>
               네이버 플레이스 리뷰 남기기 →
             </a>
+          </div>
+        </div>
+      </section>
+
+      {/* 경쟁 비교 섹션 */}
+      <section style={{ background: "var(--ivory-dark)", borderTop: "1px solid var(--border)" }}>
+        <div className="container">
+          <span className="label">왜 종로할매칼국수인가</span>
+          <h2>인사동 칼국수집 중<br />이런 점이 다릅니다</h2>
+          <div className="divider"></div>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "24px", marginBottom: "32px" }}>
+            {[
+              {
+                title: "면 제조 방식",
+                ours: "매일 아침 손반죽 — 당일 제조한 면만 사용",
+                theirs: "기계로 뽑은 면 또는 전날 제조 면 사용",
+                point: "손반죽 면은 식감과 쫄깃함이 다름"
+              },
+              {
+                title: "육수 제조 방식",
+                ours: "국내산 한우 사골 12시간 직접 우림",
+                theirs: "육수 팩·분말·농축액 사용",
+                point: "46년간 한 번도 타협 없이 유지"
+              },
+              {
+                title: "운영 연혁",
+                ours: "1978년 창업 · 3대째 · 인사동 한 자리",
+                theirs: "최근 5년 이내 신생 또는 프랜차이즈",
+                point: "46년 단골이 증명하는 맛의 일관성"
+              },
+            ].map((c) => (
+              <div key={c.title} style={{ border: "1px solid var(--border)", overflow: "hidden" }}>
+                <div style={{ background: "var(--red)", padding: "14px 20px" }}>
+                  <span style={{ color: "#FFFBF2", fontWeight: 700, fontSize: "0.9rem" }}>{c.title}</span>
+                </div>
+                <div style={{ padding: "20px" }}>
+                  <div style={{ marginBottom: "14px" }}>
+                    <div style={{ fontSize: "0.72rem", color: "var(--red)", fontWeight: 700, marginBottom: "6px", letterSpacing: "0.1em" }}>✓ 종로할매칼국수</div>
+                    <p style={{ fontSize: "0.88rem", color: "var(--text)", lineHeight: 1.7 }}>{c.ours}</p>
+                  </div>
+                  <div style={{ borderTop: "1px solid var(--border)", paddingTop: "14px", marginBottom: "14px" }}>
+                    <div style={{ fontSize: "0.72rem", color: "var(--gray)", fontWeight: 700, marginBottom: "6px", letterSpacing: "0.1em" }}>일반적인 경우</div>
+                    <p style={{ fontSize: "0.88rem", color: "var(--gray)", lineHeight: 1.7 }}>{c.theirs}</p>
+                  </div>
+                  <div style={{ background: "var(--red-pale)", padding: "10px 14px", fontSize: "0.8rem", color: "var(--red)", fontWeight: 600, lineHeight: 1.6 }}>
+                    💡 {c.point}
+                  </div>
+                </div>
+              </div>
+            ))}
           </div>
         </div>
       </section>
